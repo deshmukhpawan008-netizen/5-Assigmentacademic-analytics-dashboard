@@ -1,0 +1,201 @@
+student_id,student_name,department,section,subjects_taken,mean_marks,median_marks,std_marks,min_marks,max_marks,total_credits,weighted_gpa,mean_attendance,pass_rate,semesters_completed,risk_category,risk_score
+STU0001,Vivaan Khanna,Science,D,8,75.38,76.0,10.11,61,87,28,8.07,81.65,100.0,1,On Track,22.11
+STU0002,Naina Iyer,Engineering,A,24,53.83,53.5,12.48,28,79,84,5.81,80.88,95.83,3,On Track,35.35
+STU0003,Ishaan Jain,Arts,A,32,55.72,56.0,13.99,24,93,112,5.88,79.96,96.88,4,On Track,34.58
+STU0004,Naina Kapoor,Arts,D,24,73.92,71.0,14.56,46,96,84,7.92,84.34,100.0,3,On Track,21.91
+STU0005,Vivaan Malhotra,Science,D,16,64.19,63.0,15.06,40,91,56,7.04,75.84,100.0,2,On Track,31.15
+STU0006,Saanvi Mehta,Arts,C,24,67.12,68.0,11.75,42,84,84,7.36,84.95,100.0,3,On Track,25.75
+STU0007,Ishaan Kapoor,Engineering,A,16,72.25,70.0,12.64,51,100,56,7.91,79.09,100.0,2,On Track,25.01
+STU0008,Dev Jain,Commerce,D,16,65.06,66.5,12.6,43,82,56,7.0,90.26,100.0,2,On Track,24.86
+STU0009,Tara Singh,Arts,A,16,60.69,60.0,13.38,35,84,56,6.5,82.39,100.0,2,On Track,30.63
+STU0010,Riya Kapoor,Commerce,B,16,67.44,71.0,13.76,44,87,56,7.29,83.06,100.0,2,On Track,26.31
+STU0011,Aditya Rao,Science,D,24,62.21,59.5,12.48,37,93,84,6.79,87.2,100.0,3,On Track,27.79
+STU0012,Pari Agarwal,Science,C,32,62.5,63.0,12.19,40,89,112,6.86,82.75,100.0,4,On Track,29.4
+STU0013,Aditya Kapoor,Science,C,16,42.75,40.5,16.18,24,74,56,4.2,85.08,75.0,2,Academic Risk (Low Marks),40.32
+STU0014,Aarav Rao,Commerce,B,16,65.75,63.5,9.46,53,84,56,7.05,81.5,100.0,2,On Track,27.95
+STU0015,Aisha Bhatia,Engineering,C,8,71.0,73.0,7.89,60,81,28,7.79,88.27,100.0,1,On Track,22.09
+STU0016,Naina Rao,Arts,A,32,60.72,58.5,13.74,36,97,112,6.68,92.66,100.0,4,On Track,26.5
+STU0017,Zara Pillai,Commerce,A,32,74.44,73.0,12.7,43,100,112,8.0,86.65,100.0,4,On Track,20.68
+STU0018,Kiara Desai,Science,C,32,72.91,72.0,11.32,48,100,112,7.84,82.0,100.0,4,On Track,23.45
+STU0019,Meera Menon,Commerce,C,16,59.44,59.5,9.89,42,74,56,6.62,72.53,100.0,2,Attendance Risk (Low Attendance),35.32
+STU0020,Atharv Iyer,Engineering,D,16,65.81,65.0,10.46,50,87,56,7.3,95.2,100.0,2,On Track,22.43
+STU0021,Pari Malhotra,Arts,B,8,80.0,79.5,10.43,62,93,28,8.57,82.84,100.0,1,On Track,18.86
+STU0022,Neel Khanna,Science,A,32,74.72,73.5,11.38,50,100,112,8.05,89.25,100.0,4,On Track,19.47
+STU0023,Zara Singh,Arts,B,16,65.44,66.0,9.62,48,81,56,7.02,89.54,100.0,2,On Track,24.92
+STU0024,Krish Malhotra,Arts,C,32,63.56,60.5,10.49,45,83,112,6.95,80.38,100.0,4,On Track,29.71
+STU0025,Vivaan Kapoor,Engineering,B,16,54.12,51.0,11.29,40,83,56,6.0,74.28,100.0,2,Attendance Risk (Low Attendance),37.82
+STU0026,Ayaan Verma,Arts,C,8,75.5,75.0,4.69,70,84,28,8.11,100.0,100.0,1,On Track,14.7
+STU0027,Kavya Kumar,Arts,C,24,63.17,61.5,8.02,43,80,84,6.95,91.18,100.0,3,On Track,25.63
+STU0028,Zara Nair,Engineering,C,16,79.69,79.5,12.9,55,100,56,8.48,84.54,100.0,2,On Track,18.37
+STU0029,Kavya Shah,Engineering,A,24,58.04,59.5,10.86,37,75,84,6.4,80.88,100.0,3,On Track,32.82
+STU0030,Aisha Kapoor,Engineering,D,32,78.16,76.5,11.15,59,99,112,8.37,86.61,100.0,4,On Track,18.46
+STU0031,Aditya Khanna,Science,B,32,58.88,58.0,12.21,38,90,112,6.44,93.27,100.0,4,On Track,27.36
+STU0032,Meera Iyer,Engineering,A,24,68.29,68.5,12.63,45,91,84,7.32,86.32,100.0,3,On Track,24.5
+STU0033,Meera Verma,Arts,D,16,60.06,60.0,14.47,24,83,56,6.23,80.43,93.75,2,On Track,31.79
+STU0034,Neel Jain,Engineering,D,32,62.38,65.0,13.51,35,84,112,6.78,89.89,100.0,4,On Track,26.62
+STU0035,Atharv Singh,Engineering,B,16,86.31,87.5,8.78,65,100,56,9.02,76.53,100.0,2,On Track,17.6
+STU0036,Vihaan Pillai,Engineering,D,32,58.69,56.5,11.27,42,89,112,6.48,87.81,100.0,4,On Track,29.66
+STU0037,Dev Chopra,Science,A,32,63.38,64.0,12.45,43,86,112,6.89,78.55,100.0,4,On Track,30.55
+STU0038,Kabir Kumar,Science,B,32,61.81,61.0,13.69,37,89,112,6.62,92.94,100.0,4,On Track,25.74
+STU0039,Aditya Agarwal,Commerce,B,8,63.25,66.5,15.85,28,81,28,6.32,100.0,87.5,1,On Track,22.05
+STU0040,Riya Desai,Engineering,C,32,63.59,62.0,12.92,35,87,112,6.91,80.47,100.0,4,On Track,29.66
+STU0041,Dev Bhatia,Arts,A,8,57.0,54.5,10.66,46,77,28,6.14,84.69,100.0,1,On Track,31.92
+STU0042,Naina Chopra,Engineering,D,16,70.75,70.5,10.33,41,84,56,7.61,79.67,100.0,2,On Track,25.68
+STU0043,Aisha Rao,Science,D,32,65.5,67.0,11.74,39,86,112,7.12,82.94,100.0,4,On Track,27.52
+STU0044,Aditya Desai,Arts,C,8,49.88,52.5,11.08,35,63,28,5.39,94.13,100.0,1,Academic Risk (Low Marks),32.42
+STU0045,Pari Kumar,Science,D,16,69.44,66.5,10.22,55,85,56,7.41,82.56,100.0,2,On Track,25.31
+STU0046,Vihaan Menon,Science,B,32,62.78,61.0,12.44,24,91,112,6.78,85.25,96.88,4,On Track,28.23
+STU0047,Atharv Jain,Science,C,24,65.62,63.5,11.86,46,84,84,7.17,79.09,100.0,3,On Track,28.99
+STU0048,Vihaan Jain,Engineering,D,8,51.12,49.5,7.94,44,67,28,5.64,60.29,100.0,1,Attendance Risk (Low Attendance),45.21
+STU0049,Prisha Menon,Arts,B,24,73.54,72.5,10.83,55,100,84,7.89,86.32,100.0,3,On Track,21.35
+STU0050,Reyansh Chopra,Science,B,24,68.08,67.0,9.79,48,86,84,7.3,85.37,100.0,3,On Track,25.0
+STU0051,Atharv Kapoor,Engineering,B,32,72.28,72.5,11.31,47,100,112,7.79,92.13,100.0,4,On Track,19.78
+STU0052,Tara Reddy,Science,B,24,77.67,78.5,11.9,49,100,84,8.32,79.48,100.0,3,On Track,21.61
+STU0053,Ayaan Iyer,Engineering,C,8,70.12,69.5,9.16,59,82,28,7.68,83.97,100.0,1,On Track,24.34
+STU0054,Reyansh Sharma,Science,A,8,51.88,51.5,10.36,38,66,28,5.57,90.14,100.0,1,On Track,32.82
+STU0055,Zara Verma,Science,C,24,54.58,53.5,11.95,35,80,84,5.99,85.86,100.0,3,On Track,32.91
+STU0056,Ayaan Sharma,Science,B,8,48.25,49.0,11.62,33,71,28,5.39,77.66,100.0,1,Academic Risk (Low Marks),39.99
+STU0057,Neel Jain,Science,A,16,54.88,53.0,11.67,33,72,56,6.12,91.42,100.0,2,On Track,30.5
+STU0058,Tara Mehta,Engineering,B,16,59.88,61.0,9.24,38,76,56,6.52,87.28,100.0,2,On Track,29.16
+STU0059,Myra Pillai,Arts,D,8,52.25,51.5,14.51,30,76,28,5.75,93.41,100.0,1,On Track,31.29
+STU0060,Kabir Singh,Science,D,8,63.5,61.5,15.43,46,90,28,6.79,68.26,100.0,1,Attendance Risk (Low Attendance),34.6
+STU0061,Arjun Sharma,Engineering,A,8,60.38,61.0,14.49,34,81,28,6.86,85.58,100.0,1,On Track,29.54
+STU0062,Kiara Gupta,Arts,B,16,52.31,52.5,10.93,25,70,56,5.66,87.58,93.75,2,On Track,33.58
+STU0063,Dhruv Verma,Arts,C,8,42.12,38.0,13.44,26,67,28,4.18,88.34,87.5,1,Academic Risk (Low Marks),39.39
+STU0064,Aisha Shah,Commerce,A,32,56.09,57.5,13.32,34,82,112,6.21,80.85,100.0,4,On Track,34.01
+STU0065,Meera Verma,Engineering,C,32,63.56,62.5,15.56,33,98,112,6.81,88.54,100.0,4,On Track,26.45
+STU0066,Ayaan Jain,Arts,B,16,71.56,72.5,9.73,54,92,56,7.62,92.38,100.0,2,On Track,20.11
+STU0067,Neel Patel,Engineering,B,32,59.88,58.5,13.35,31,90,112,6.61,85.15,100.0,4,On Track,30.01
+STU0068,Aarav Menon,Science,D,16,65.88,65.0,11.25,39,83,56,7.09,88.71,100.0,2,On Track,24.99
+STU0069,Saanvi Gupta,Science,C,8,72.38,73.5,7.85,58,85,28,7.61,83.31,100.0,1,On Track,23.25
+STU0070,Arjun Rao,Engineering,A,24,61.5,61.5,10.31,44,81,84,6.77,87.16,100.0,3,On Track,28.24
+STU0071,Kabir Bhatia,Engineering,A,32,44.91,45.0,11.53,24,67,112,4.71,87.38,90.62,4,Academic Risk (Low Marks),38.1
+STU0072,Kiara Singh,Commerce,C,32,66.38,67.0,11.52,44,89,112,7.17,88.94,100.0,4,On Track,24.6
+STU0073,Aarav Singh,Commerce,B,24,70.58,73.0,11.64,42,84,84,7.58,81.82,100.0,3,On Track,24.92
+STU0074,Krish Iyer,Science,C,8,69.88,63.5,18.19,47,100,28,7.46,100.0,100.0,1,On Track,18.07
+STU0075,Vihaan Singh,Commerce,A,24,51.75,49.5,10.46,37,77,84,5.71,80.67,100.0,3,On Track,36.68
+STU0076,Aarav Gupta,Arts,B,8,82.5,79.5,11.65,68,100,28,8.75,67.21,100.0,1,Attendance Risk (Low Attendance),23.62
+STU0077,Aisha Nair,Science,C,8,56.0,57.0,12.22,39,72,28,6.11,74.7,100.0,1,Attendance Risk (Low Attendance),36.52
+STU0078,Vivaan Shah,Arts,B,16,55.31,58.5,13.42,30,80,56,6.04,75.27,100.0,2,On Track,36.71
+STU0079,Atharv Iyer,Arts,C,24,66.17,66.0,10.18,41,82,84,7.18,89.59,100.0,3,On Track,24.46
+STU0080,Aisha Desai,Arts,B,32,67.31,65.5,10.65,49,89,112,7.2,83.68,100.0,4,On Track,26.14
+STU0081,Meera Reddy,Science,B,16,67.56,65.0,12.66,48,89,56,7.38,83.71,100.0,2,On Track,25.98
+STU0082,Myra Verma,Arts,C,24,81.79,83.5,10.28,62,100,84,8.63,89.59,100.0,3,On Track,15.09
+STU0083,Diya Khanna,Science,D,24,52.17,51.5,12.73,31,72,84,5.71,94.76,100.0,3,On Track,30.79
+STU0084,Naina Kumar,Engineering,C,24,59.29,60.0,12.86,35,80,84,6.55,79.33,100.0,3,On Track,32.69
+STU0085,Pari Gupta,Engineering,B,16,67.62,71.0,11.85,46,91,56,7.46,84.0,100.0,2,On Track,25.83
+STU0086,Saanvi Verma,Arts,C,16,49.38,45.5,13.57,29,74,56,5.45,77.15,93.75,2,Academic Risk (Low Marks),39.51
+STU0087,Reyansh Iyer,Engineering,C,16,67.25,65.5,11.65,48,94,56,7.18,90.74,100.0,2,On Track,23.35
+STU0088,Ishaan Kumar,Arts,A,32,76.97,76.5,9.46,61,100,112,8.21,84.31,100.0,4,On Track,20.09
+STU0089,Reyansh Verma,Arts,B,8,49.38,48.5,11.31,31,66,28,5.43,88.05,100.0,1,Academic Risk (Low Marks),35.15
+STU0090,Kiara Malhotra,Arts,A,24,81.12,82.0,13.02,57,100,84,8.63,88.47,100.0,3,On Track,15.94
+STU0091,Riya Patel,Arts,A,16,67.56,64.5,9.79,49,83,56,7.3,82.84,100.0,2,On Track,26.33
+STU0092,Dhruv Reddy,Engineering,D,32,69.41,68.5,12.19,36,95,112,7.47,82.74,100.0,4,On Track,25.26
+STU0093,Pari Kapoor,Commerce,A,24,58.38,57.5,12.62,31,81,84,6.5,85.98,100.0,3,On Track,30.58
+STU0094,Rohan Rao,Science,D,16,69.31,68.0,8.32,54,86,56,7.52,87.42,100.0,2,On Track,23.45
+STU0095,Neel Khanna,Science,D,16,53.81,53.0,7.81,37,71,56,5.98,78.71,100.0,2,On Track,36.23
+STU0096,Pari Mehta,Science,D,32,62.25,62.5,13.69,34,89,112,6.74,77.4,100.0,4,On Track,31.69
+STU0097,Aisha Verma,Science,D,16,78.81,81.5,14.47,48,100,56,8.39,88.54,100.0,2,On Track,17.3
+STU0098,Pari Sharma,Engineering,A,8,67.75,71.0,10.54,51,81,28,7.39,73.16,100.0,1,Attendance Risk (Low Attendance),30.09
+STU0099,Aarav Khanna,Engineering,B,8,64.62,60.0,14.28,46,87,28,6.82,98.88,100.0,1,On Track,21.68
+STU0100,Reyansh Shah,Engineering,B,8,76.75,79.0,9.44,62,92,28,8.43,82.81,100.0,1,On Track,20.83
+STU0101,Arjun Verma,Engineering,B,24,58.67,58.5,13.53,36,92,84,6.36,87.01,100.0,3,On Track,29.99
+STU0102,Rohan Jain,Arts,A,32,56.47,56.5,10.62,24,75,112,6.08,85.53,96.88,4,On Track,31.91
+STU0103,Kiara Shah,Science,A,16,55.56,56.0,10.08,33,73,56,6.16,95.26,100.0,2,On Track,28.56
+STU0104,Pari Gupta,Science,A,8,54.88,54.0,12.8,32,77,28,6.11,89.43,100.0,1,On Track,31.3
+STU0105,Aarav Malhotra,Science,D,24,57.0,57.5,9.93,35,76,84,6.31,87.68,100.0,3,On Track,30.73
+STU0106,Dhruv Rao,Arts,C,24,68.33,68.5,12.51,43,90,84,7.42,84.16,100.0,3,On Track,25.34
+STU0107,Tara Iyer,Engineering,C,16,63.75,65.0,11.66,36,82,56,6.75,76.72,100.0,2,On Track,31.06
+STU0108,Kiara Bhatia,Science,A,24,70.33,69.5,13.65,45,93,84,7.5,89.79,100.0,3,On Track,21.89
+STU0109,Tara Shah,Commerce,C,8,59.0,54.5,11.56,44,73,28,6.46,89.91,100.0,1,On Track,28.64
+STU0110,Navya Pillai,Science,B,24,44.46,45.0,10.23,24,69,84,4.61,76.76,91.67,3,Academic Risk (Low Marks),42.62
+STU0111,Pari Pillai,Science,D,8,51.12,49.5,7.75,41,63,28,5.68,95.79,100.0,1,On Track,31.01
+STU0112,Aisha Khanna,Science,D,16,69.75,69.0,14.83,42,94,56,7.57,86.76,100.0,2,On Track,23.45
+STU0113,Neel Verma,Science,C,8,65.62,68.0,10.5,51,79,28,6.93,78.23,100.0,1,On Track,29.34
+STU0114,Aditya Singh,Engineering,B,32,57.19,58.0,12.33,34,82,112,6.28,85.24,100.0,4,On Track,31.59
+STU0115,Diya Gupta,Arts,D,8,71.25,70.0,7.01,61,84,28,7.64,96.87,100.0,1,On Track,18.5
+STU0116,Diya Pillai,Engineering,A,24,69.67,66.0,12.93,43,92,84,7.51,83.48,100.0,3,On Track,24.81
+STU0117,Kiara Pillai,Arts,A,32,71.69,71.5,12.32,49,94,112,7.63,96.54,100.0,4,On Track,18.37
+STU0118,Aditya Patel,Science,C,32,46.16,45.5,10.33,24,71,112,4.79,82.25,90.62,4,Academic Risk (Low Marks),39.4
+STU0119,Meera Bhatia,Commerce,C,24,57.71,60.0,14.84,24,81,84,6.18,81.48,95.83,3,On Track,32.78
+STU0120,Saanvi Gupta,Arts,C,24,68.54,69.0,8.99,51,83,84,7.52,78.5,100.0,3,On Track,27.48
+STU0121,Aarav Sharma,Engineering,D,16,44.5,45.5,10.41,25,68,56,4.36,87.72,87.5,2,Academic Risk (Low Marks),38.21
+STU0122,Myra Patel,Science,A,16,68.75,68.5,12.45,41,93,56,7.39,72.0,100.0,2,Attendance Risk (Low Attendance),29.95
+STU0123,Prisha Rao,Engineering,C,24,72.71,70.5,16.71,44,100,84,7.86,84.15,100.0,3,On Track,22.71
+STU0124,Aisha Agarwal,Engineering,B,24,51.0,51.0,13.37,32,85,84,5.62,80.92,100.0,3,On Track,37.03
+STU0125,Saanvi Kumar,Science,A,24,54.79,50.5,11.3,39,82,84,5.88,94.08,100.0,3,On Track,29.49
+STU0126,Saanvi Mehta,Science,C,8,62.62,63.0,12.79,47,86,28,6.89,100.0,100.0,1,On Track,22.43
+STU0127,Tara Pillai,Science,A,8,55.88,52.0,13.57,44,78,28,6.11,90.31,100.0,1,On Track,30.35
+STU0128,Sia Agarwal,Commerce,D,32,64.16,63.0,9.92,49,98,112,6.93,85.66,100.0,4,On Track,27.24
+STU0129,Tara Gupta,Engineering,C,8,68.25,67.5,13.95,43,84,28,7.5,83.5,100.0,1,On Track,25.65
+STU0130,Navya Patel,Science,A,32,70.34,69.5,13.03,44,100,112,7.53,82.3,100.0,4,On Track,24.88
+STU0131,Rohan Bhatia,Science,B,24,75.38,77.5,11.34,54,92,84,8.01,88.64,100.0,3,On Track,19.32
+STU0132,Ishaan Menon,Arts,A,16,74.62,78.0,11.04,54,89,56,7.95,82.51,100.0,2,On Track,22.22
+STU0133,Anaya Sharma,Science,C,24,50.33,49.5,9.99,25,69,84,5.46,76.24,95.83,3,On Track,39.31
+STU0134,Ayaan Agarwal,Science,A,8,70.25,67.5,10.28,57,84,28,7.71,95.19,100.0,1,On Track,19.77
+STU0135,Anaya Singh,Commerce,C,8,69.38,72.0,21.63,40,94,28,7.5,79.51,100.0,1,On Track,26.57
+STU0136,Navya Kumar,Engineering,C,16,78.31,80.5,11.77,54,96,56,8.32,85.24,100.0,2,On Track,18.92
+STU0137,Myra Singh,Science,C,24,67.75,65.0,11.2,51,97,84,7.39,86.09,100.0,3,On Track,24.91
+STU0138,Sia Malhotra,Engineering,A,24,68.96,70.0,10.79,45,89,84,7.45,89.62,100.0,3,On Track,22.78
+STU0139,Navya Verma,Engineering,A,32,60.0,59.0,12.91,34,84,112,6.46,79.68,100.0,4,On Track,32.13
+STU0140,Navya Shah,Science,D,16,71.38,73.5,10.11,54,95,56,7.73,80.18,100.0,2,On Track,25.1
+STU0141,Aarav Jain,Science,C,16,53.69,53.0,12.35,32,79,56,6.0,84.12,100.0,2,On Track,34.14
+STU0142,Vivaan Chopra,Arts,D,16,76.25,78.0,11.78,47,90,56,8.2,81.82,100.0,2,On Track,21.52
+STU0143,Kabir Sharma,Science,A,24,57.92,58.5,12.57,38,86,84,6.38,90.13,100.0,3,On Track,29.2
+STU0144,Ishaan Chopra,Science,C,32,71.09,72.5,9.27,53,87,112,7.63,85.75,100.0,4,On Track,23.05
+STU0145,Saanvi Desai,Arts,A,24,65.79,66.0,10.1,49,91,84,7.2,82.21,100.0,3,On Track,27.64
+STU0146,Arjun Verma,Engineering,A,8,55.88,55.5,15.08,38,79,28,6.11,74.06,100.0,1,Attendance Risk (Low Attendance),36.85
+STU0147,Meera Menon,Engineering,C,16,77.5,77.0,12.18,52,97,56,8.34,95.8,100.0,2,On Track,15.18
+STU0148,Aisha Menon,Engineering,D,32,61.81,60.0,12.01,41,92,112,6.65,86.48,100.0,4,On Track,28.32
+STU0149,Zara Khanna,Commerce,C,24,70.75,70.0,11.34,46,94,84,7.55,85.72,100.0,3,On Track,23.26
+STU0150,Meera Pillai,Arts,C,16,72.69,74.0,11.82,44,91,56,7.96,83.48,100.0,2,On Track,22.99
+STU0151,Aditya Sharma,Commerce,C,24,71.88,72.0,12.58,44,100,84,7.71,85.6,100.0,3,On Track,22.63
+STU0152,Anaya Rao,Engineering,A,24,67.83,68.0,8.82,49,85,84,7.37,77.46,100.0,3,On Track,28.32
+STU0153,Krish Gupta,Arts,C,8,65.38,61.5,12.84,46,81,28,7.0,79.43,100.0,1,On Track,29.0
+STU0154,Kiara Shah,Arts,D,24,47.29,47.5,13.87,27,78,84,5.04,85.77,91.67,3,Academic Risk (Low Marks),37.32
+STU0155,Ayaan Singh,Science,D,8,80.25,80.5,11.8,60,100,28,8.64,79.03,100.0,1,On Track,20.24
+STU0156,Myra Menon,Arts,A,16,64.19,63.0,11.89,45,92,56,7.07,72.4,100.0,2,Attendance Risk (Low Attendance),32.53
+STU0157,Anaya Singh,Engineering,C,16,73.62,77.0,15.03,44,100,56,7.93,92.34,100.0,2,On Track,18.89
+STU0158,Navya Bhatia,Science,B,8,67.5,64.5,14.92,42,85,28,7.32,91.4,100.0,1,On Track,22.94
+STU0159,Tara Sharma,Arts,A,24,59.04,60.5,13.26,33,96,84,6.38,81.54,100.0,3,On Track,31.96
+STU0160,Tara Khanna,Science,D,8,65.75,67.0,13.31,43,82,28,7.11,74.43,100.0,1,Attendance Risk (Low Attendance),30.78
+STU0161,Ishaan Pillai,Science,B,16,66.12,68.5,9.0,48,78,56,7.2,89.17,100.0,2,On Track,24.66
+STU0162,Kabir Kumar,Science,A,16,63.19,66.5,11.53,40,81,56,6.98,93.94,100.0,2,On Track,24.51
+STU0163,Rohan Jain,Science,D,16,70.69,68.5,15.64,49,97,56,7.34,91.24,100.0,2,On Track,21.09
+STU0164,Navya Singh,Science,B,24,64.17,63.0,12.53,29,89,84,6.96,82.86,95.83,3,On Track,28.35
+STU0165,Anaya Singh,Arts,A,8,53.62,53.0,11.76,29,67,28,5.61,76.51,87.5,1,On Track,37.22
+STU0166,Zara Chopra,Arts,C,24,65.46,66.0,11.48,43,89,84,7.07,89.29,100.0,3,On Track,25.01
+STU0167,Vihaan Chopra,Science,A,32,72.03,70.5,13.16,37,100,112,7.77,92.28,100.0,4,On Track,19.87
+STU0168,Aditya Bhatia,Commerce,D,32,66.78,65.5,10.24,51,90,112,7.27,78.06,100.0,4,On Track,28.71
+STU0169,Arjun Menon,Engineering,B,8,60.38,60.0,8.14,51,74,28,6.68,88.25,100.0,1,On Track,28.47
+STU0170,Naina Shah,Arts,B,8,53.75,54.0,15.11,25,74,28,5.46,95.84,87.5,1,On Track,29.41
+STU0171,Dev Sharma,Engineering,B,8,78.12,80.5,9.48,64,91,28,8.57,85.19,100.0,1,On Track,19.05
+STU0172,Dev Sharma,Arts,B,24,70.88,71.5,8.52,56,86,84,7.6,80.94,100.0,3,On Track,25.1
+STU0173,Vihaan Kapoor,Arts,B,8,52.75,52.5,13.02,39,75,28,5.89,80.93,100.0,1,On Track,35.98
+STU0174,Anaya Khanna,Engineering,D,16,51.94,55.5,12.88,29,80,56,5.29,79.93,87.5,2,On Track,36.86
+STU0175,Tara Jain,Science,D,32,59.41,59.0,9.83,36,81,112,6.39,83.34,100.0,4,On Track,31.02
+STU0176,Vivaan Singh,Engineering,B,32,64.06,64.0,14.83,32,100,112,6.87,87.84,100.0,4,On Track,26.43
+STU0177,Diya Sharma,Science,D,16,56.38,56.5,10.84,37,70,56,6.02,77.97,100.0,2,On Track,34.98
+STU0178,Anaya Rao,Engineering,A,16,50.19,46.5,11.78,34,71,56,5.59,74.22,100.0,2,Attendance Risk (Low Attendance),40.2
+STU0179,Kiara Malhotra,Engineering,C,8,55.75,53.5,11.99,45,83,28,5.89,89.47,100.0,1,On Track,30.76
+STU0180,Riya Bhatia,Arts,C,8,75.25,77.0,10.22,55,86,28,8.21,84.28,100.0,1,On Track,21.14
+STU0181,Vihaan Agarwal,Engineering,C,16,58.44,58.0,10.38,45,78,56,6.32,85.39,100.0,2,On Track,30.78
+STU0182,Rohan Reddy,Science,D,8,54.38,54.0,10.85,41,68,28,6.0,71.26,100.0,1,Attendance Risk (Low Attendance),38.87
+STU0183,Myra Bhatia,Engineering,B,8,68.25,69.5,17.53,38,100,28,7.11,81.65,100.0,1,On Track,26.39
+STU0184,Kabir Patel,Science,C,32,71.38,72.0,11.83,41,96,112,7.59,85.35,100.0,4,On Track,23.03
+STU0185,Prisha Sharma,Engineering,D,32,58.0,58.5,11.09,37,81,112,6.36,87.08,100.0,4,On Track,30.37
+STU0186,Meera Iyer,Arts,B,32,67.94,67.0,11.75,52,97,112,7.24,88.12,100.0,4,On Track,23.99
+STU0187,Aarav Gupta,Commerce,D,24,54.54,54.5,11.34,28,81,84,5.8,74.14,95.83,3,Attendance Risk (Low Attendance),37.62
+STU0188,Meera Menon,Commerce,A,24,61.92,60.5,8.98,44,78,84,6.73,98.29,100.0,3,On Track,23.53
+STU0189,Myra Kumar,Science,D,32,55.69,56.0,8.83,40,76,112,6.11,77.02,100.0,4,On Track,35.78
+STU0190,Arjun Pillai,Engineering,B,32,64.19,61.5,12.1,40,88,112,6.93,81.92,100.0,4,On Track,28.72
+STU0191,Diya Rao,Science,D,32,75.38,76.5,11.95,46,100,112,8.07,84.27,100.0,4,On Track,21.06
+STU0192,Meera Nair,Science,A,16,63.94,64.5,7.12,53,75,56,6.93,93.9,100.0,2,On Track,24.08
+STU0193,Prisha Agarwal,Science,C,32,47.59,46.5,10.27,27,69,112,5.22,87.65,96.88,4,Academic Risk (Low Marks),36.39
+STU0194,Arjun Shah,Arts,B,8,75.38,74.0,7.8,67,91,28,8.07,77.82,100.0,1,On Track,23.64
+STU0195,Krish Pillai,Arts,D,16,68.88,69.0,13.47,47,89,56,7.41,83.76,100.0,2,On Track,25.17
+STU0196,Vihaan Kapoor,Engineering,B,32,68.03,68.0,13.57,34,99,112,7.26,83.85,100.0,4,On Track,25.64
+STU0197,Sia Singh,Engineering,A,32,62.59,63.5,10.52,41,87,112,6.8,82.24,100.0,4,On Track,29.55
+STU0198,Meera Sharma,Engineering,B,16,52.75,50.5,12.78,37,80,56,5.7,74.44,100.0,2,Attendance Risk (Low Attendance),38.57
+STU0199,Navya Kapoor,Science,A,8,58.62,59.5,9.49,46,71,28,6.29,60.29,100.0,1,Attendance Risk (Low Attendance),40.71
+STU0200,Saanvi Sharma,Engineering,B,24,61.46,60.0,12.33,40,81,84,6.74,87.28,100.0,3,On Track,28.21

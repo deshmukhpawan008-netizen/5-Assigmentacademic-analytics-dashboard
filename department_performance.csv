@@ -1,0 +1,5 @@
+department,unique_students,total_records,mean_marks,median_marks,std_marks,mean_attendance,pass_rate,total_credits
+Arts,50,920,65.67,66.0,14.4,85.12,98.91,3220
+Commerce,20,440,63.83,64.0,13.4,84.11,99.32,1540
+Engineering,60,1224,63.57,63.0,14.55,84.41,99.35,4284
+Science,70,1384,63.11,63.0,14.41,85.0,99.06,4844
